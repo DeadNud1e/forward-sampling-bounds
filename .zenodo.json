@@ -1,0 +1,9 @@
+{
+  "title": "A Counterexample to the Tightness Conjecture for Forward Sampling Schemes",
+  "creators": [{"name": "Shcherban, Sergei"}],
+  "description": "<p>For a binary alphabet with w = 16 and k = 1, the exact minimum density of a forward sampling scheme is 15423 / 131072. This exceeds the rotation bound by one charged context and gives a computational counterexample to Conjecture 1 of Kille et al. (doi:10.1093/bioinformatics/btae736). A second instance with w = 15 and k = 2 has minimum density 15424 / 131072.</p><p>The archive includes a research note, exhaustive witnesses, two LRAT certificates, a separate clause specification and two proof checkers. The Lean development covers the general counting bounds. Run <code>bash reproduce.sh</code> to verify the finite instances offline.</p><p>The MIT license applies to code and Lean sources. The research text, results, witnesses and certificates are licensed under CC BY 4.0.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["forward sampling", "universal hitting sets", "minimizers", "SAT certificates", "Lean"]
+}
