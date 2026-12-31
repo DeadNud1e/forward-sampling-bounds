@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the results, code or certificates."
+title: "A Counterexample to the Tightness Conjecture for Forward Sampling Schemes"
+authors:
+  - family-names: Shcherban
+    given-names: Sergei
+repository-code: "https://github.com/DeadNud1e/forward-sampling-bounds"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - forward sampling
+  - universal hitting sets
+  - minimizers
+  - SAT certificates
+  - Lean
